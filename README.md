@@ -20,7 +20,7 @@
 |---|---|---|---|
 | 사전 학습 | LLM API, RAG, LangGraph 기초 | `src/` 연습 코드 | 진행 중 |
 | 1. 분석 | RFP 분석, 요구사항 도출, 프로젝트 목표 구체화 | [docs/01_rfp_analysis.md](docs/01_rfp_analysis.md) | 진행 중 |
-| 2. 프로토타입 | 아키텍처 설계, 모델 선정, 프로토타입 (RAG + 라우터) | [src/rag_prototype](src/rag_prototype) | 진행 중 |
+| 2. 프로토타입 | 아키텍처 설계, 모델 선정, 프로토타입 (RAG + 라우터) | [src/rag_prototype](src/rag_prototype), 리뷰 반영 할 일 [docs/03_review_todo.md](docs/03_review_todo.md) | 진행 중 |
 | 3. 개선·배포 | 평가 기반 개선, 회의록 기능, 배포, 모니터링 | 배포된 서비스 | 예정 |
 | 4. 정리 | 결과 발표 자료, 회고 | 발표 자료, 회고 | 예정 |
 
@@ -41,6 +41,7 @@
 ├── docs/
 │   ├── 01_rfp_analysis.md      # RFP 분석, 요구사항, 비용, 목표 세분화
 │   ├── 02_topic_selection.md   # 주제 선정 근거와 도메인 확장 계획
+│   ├── 03_review_todo.md       # 코드 리뷰에서 요청된 수정 사항 (할 일 목록)
 │   ├── decision-log.md         # 주요 기술 결정과 이유
 │   └── study-log.md            # 날짜별 학습 기록, 막힌 점과 해결 방법
 ├── src/
